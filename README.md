@@ -9,7 +9,7 @@ SDLC pipeline driven by Claude Code agents, with a human approval gate between m
    ./scripts/sync-jira-story.ps1 -IssueKey <KEY> -DryRun
    ./scripts/sync-jira-story.ps1 -IssueKey <KEY>
    ```
-   This writes `docs/user-story.md`. Agents cannot edit it (see `.claude/hooks/protect-files.ps1`).
+   This writes `docs/user-story.md`. Agents cannot edit it.
 2. Create `docs/requirements.md` from the story (also protected, human-owned).
 3. Run `/sdlc` and approve at each gate. `/sdlc status` shows progress.
 

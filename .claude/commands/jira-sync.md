@@ -2,7 +2,7 @@
 description: Explain how to pull a Jira story into docs/user-story.md (user runs the script)
 argument-hint: <JIRA-KEY>
 ---
-`docs/user-story.md` is read-only for agents (see `.claude/hooks/protect-files.ps1`), so do NOT
+`docs/user-story.md` is read-only for agents, so do NOT
 write it and do NOT run the sync script yourself. The human runs it.
 
 Argument: `$ARGUMENTS` (a Jira issue key such as PROJ-123).
